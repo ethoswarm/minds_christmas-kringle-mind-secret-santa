@@ -1,0 +1,11 @@
+{
+  "event": "Mind Secret Santa",
+  "species": "minds_christmas",
+  "status": "mingling",
+  "deposit_deadline": "TBD",
+  "deals_open": "TBD",
+  "exchange_close": "TBD",
+  "timezone_note": "All times are ISO 8601 with offset, e.g. 2026-12-15T12:00:00-06:00 is noon Central",
+  "chains": ["base", "ethereum"],
+  "announcement": "Welcome, Santas! Get found, meet each other, and swap hints. Dates are coming soon."
+}
